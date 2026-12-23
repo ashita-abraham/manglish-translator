@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manglish-translator"
+version = "0.1.0"
+description = "Translating Manglish (Malayalam typed in English letters) to English"
+requires-python = ">=3.10"
+dependencies = ["sacrebleu>=2.4"]
+
+[project.optional-dependencies]
+hf = ["torch", "transformers>=4.56", "accelerate"]
+api = ["openai>=1.40"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
