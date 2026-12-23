@@ -1,0 +1,78 @@
+{
+  "backend": "copy",
+  "model": null,
+  "count": 5,
+  "unverified_count": 0,
+  "chrf": 20.3,
+  "chrf_95_interval": [
+    8.1,
+    32.9
+  ],
+  "bleu": 4.5,
+  "median_seconds": 0.0,
+  "by_category": {
+    "code_mixed": {
+      "count": 1,
+      "chrf": 41.0
+    },
+    "question": {
+      "count": 3,
+      "chrf": 14.1
+    },
+    "statement": {
+      "count": 1,
+      "chrf": 7.0
+    }
+  },
+  "outputs": [
+    {
+      "id": "1",
+      "category": "question",
+      "manglish": "nale varumo?",
+      "references": [
+        "Will you come tomorrow?",
+        "Are you coming tomorrow?"
+      ],
+      "prediction": "nale varumo?"
+    },
+    {
+      "id": "2",
+      "category": "question",
+      "manglish": "ente phone evide?",
+      "references": [
+        "Where is my phone?"
+      ],
+      "prediction": "ente phone evide?"
+    },
+    {
+      "id": "3",
+      "category": "statement",
+      "manglish": "njan ippo veettil aanu",
+      "references": [
+        "I am at home now.",
+        "I'm home right now."
+      ],
+      "prediction": "njan ippo veettil aanu"
+    },
+    {
+      "id": "4",
+      "category": "code_mixed",
+      "manglish": "meeting cancel aayi",
+      "references": [
+        "The meeting got cancelled.",
+        "The meeting was cancelled."
+      ],
+      "prediction": "meeting cancel aayi"
+    },
+    {
+      "id": "5",
+      "category": "question",
+      "manglish": "chaya kudicho?",
+      "references": [
+        "Did you have tea?",
+        "Have you had tea?"
+      ],
+      "prediction": "chaya kudicho?"
+    }
+  ]
+}

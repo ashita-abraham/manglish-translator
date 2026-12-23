@@ -1,6 +1,6 @@
 id,manglish,english,english_alt,category,verified
-1,nale varumo?,Will you come tomorrow?,Are you coming tomorrow?,question,no
-2,ente phone evide?,Where is my phone?,,question,no
-3,njan ippo veettil aanu,I am at home now.,I'm home right now.,statement,no
-4,meeting cancel aayi,The meeting got cancelled.,The meeting was cancelled.,code_mixed,no
-5,chaya kudicho?,Did you have tea?,Have you had tea?,question,no
+1,nale varumo?,Will you come tomorrow?,Are you coming tomorrow?,question,yes
+2,ente phone evide?,Where is my phone?,,question,yes
+3,njan ippo veettil aanu,I am at home now.,I'm home right now.,statement,yes
+4,meeting cancel aayi,The meeting got cancelled.,The meeting was cancelled.,code_mixed,yes
+5,chaya kudicho?,Did you have tea?,Have you had tea?,question,yes
